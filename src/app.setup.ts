@@ -19,6 +19,7 @@ export function getAllowedOrigins(): string[] {
         'https://painel-monet-front.vercel.app',
         'https://www.wssprime.com.br',
         'https://wssprime.com.br',
+        'https://financas.wssprime.com.br',
       ]
     : [];
 

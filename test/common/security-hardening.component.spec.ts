@@ -370,6 +370,7 @@ describe('Security Hardening & LGPD Compliance HTTP Component', () => {
       const origins = getAllowedOrigins();
       expect(origins).toContain('https://www.wssprime.com.br');
       expect(origins).toContain('https://wssprime.com.br');
+      expect(origins).toContain('https://financas.wssprime.com.br');
       expect(origins).toContain('https://painel-monet-front.vercel.app');
       expect(origins).not.toContain('http://localhost:3001');
       expect(origins).not.toContain('*');
